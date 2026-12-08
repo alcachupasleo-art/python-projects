@@ -8,3 +8,7 @@ print(type(name))
 print(type(uid))
 print(type(dmg))
 print(type(genshin_player))
+
+#TYPE() Ang type() ay isang built-in function sa Python na ginagamit para malaman kung anong data type ang isang value o variable.
+dmg = 100000
+print(type(dmg)) #Output: 'int'>. means ang variable na dmg may data type na int.
