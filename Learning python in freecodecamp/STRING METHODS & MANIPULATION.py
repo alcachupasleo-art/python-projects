@@ -51,8 +51,6 @@ print(filename.endswith("zhongli")) #Output: True. Chine-check kung nagtatapos a
 #Dahil oo, True ang result.
 
 
-
-
 #STRING MANIPULATION 
 #Ang String Manipulation ay proseso ng pag-manipulate o pag-modify ng strings para makuha ang gusto mong resulta.
 first_name = "furina"
