@@ -59,4 +59,3 @@ full_name = first_name.capitalize() + last_name.capitalize() #gumamit ng .capita
 # Ang + – para pagsamahin ang dalawang strings.
 print(full_name) #para i-store ang resulting string.
 
-titi = "ni childe"
