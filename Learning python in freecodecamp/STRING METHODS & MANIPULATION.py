@@ -58,3 +58,5 @@ last_name = "\tde fontaine" #naglagay ako tab escape ng hindi mag dikit ang furi
 full_name = first_name.capitalize() + last_name.capitalize() #gumamit ng .capitalize para gawing cap ang first letter.
 # Ang + – para pagsamahin ang dalawang strings.
 print(full_name) #para i-store ang resulting string.
+
+titi = "ni childe"
