@@ -39,7 +39,7 @@ print(is_DPS)
 
 #RULES FOR PUTTING NAMES ON VARIABLES
 name = "Arlicchino"
-shes_age = 28
+shes_age = 28 #Only have 1 special chara is underscore(_)
 pyro1 = "DPS"
 #Correct
 
@@ -52,6 +52,12 @@ pyro1 = "DPS"
 # pwede gumamit ng nums, pero hindi sa simula.
 #pwde gumamit ng undescore(_)
 #Case-sensitive ang python (name at Name ay magkaiba)
+#Ex:
+name = "Manlalakbay"
+NAME = "Tabibito" #This is different variable because this is uppercase.
+print(name, NAME)
+
+
 
 #PRACTICE CODE
 IGN = "Manlalakbay"
@@ -75,4 +81,11 @@ print("Max Weapon level:", weap_lvl)
 acc = "In Genshin"
 name = "Malalakbay"
 uid = 898120845
-print(acc,name,uid)
+print("Account = ", acc, "Name = ", name, "Uid = ", uid) 
+#Yes Reusable ang mga variables sa python
+#Ibig sabihin, once na nag-store ka ng value sa isang variable, puwede mo itong gamitin nang paulit-ulit kahit saan sa iyong code (basta accessible ito sa scope).
+name = "Manlalakbay"
+print(name)
+print(name)
+print(name)
+print("Name:", name, "Uid:", uid)
