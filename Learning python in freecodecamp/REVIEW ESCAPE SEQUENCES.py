@@ -46,4 +46,4 @@ print("I'm Arlicchino ")
 print("She said\"Hello\" to me") #Ouput: She said "Hello" to me.
 print("my favorite food is \"KIFFY\"") #Output: My favorite food is KIFFY.
 #Reminder: Kung single quotes ang ginamit mo sa String, hindi mo na kailangang i-escape ang double quotes.
-print('she said "Fuck" to me')
+print('she said "Fuck" to me') #Output: she said "Fuck" to me.
