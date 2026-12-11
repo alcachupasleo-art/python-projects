@@ -28,3 +28,8 @@ if re.fullmatch(r'\d+:\d+', time):
     print('Valid time format!')
 else:
     print('Invald time format!')
+
+#re.findall() – Hanapin lahat ng matches.
+#Ang re.findall() ay ginagamit kapag gusto mong makuha lahat ng matches sa isang string
+import re
+mennu = ''
