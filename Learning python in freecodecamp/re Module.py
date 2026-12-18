@@ -32,4 +32,4 @@ else:
 #re.findall() – Hanapin lahat ng matches.
 #Ang re.findall() ay ginagamit kapag gusto mong makuha lahat ng matches sa isang string
 import re
-mennu = ''
+menu = '            '
